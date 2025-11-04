@@ -51,3 +51,15 @@ section.visible { opacity: 1; transform: translateY(0); }
 #case-study { padding: 50px; max-width: 900px; margin: auto; }
 #case-study h2 { color: #00c8ff; }
 #case-study ul { list-style-type: square; }
+
+
+/* Sleeker Typography & Spacing */
+body { letter-spacing: 0.3px; }
+h1, h2, h3 { font-weight: 500; }
+section { padding-top: 60px; padding-bottom: 60px; }
+
+/* Softer hero gradient */
+#hero { background: linear-gradient(160deg, #000000 0%, #05141f 100%); }
+
+/* Reduced glow, more executive tone */
+.resume-btn, .cta-btn { border-radius: 4px; font-weight: 500; }
